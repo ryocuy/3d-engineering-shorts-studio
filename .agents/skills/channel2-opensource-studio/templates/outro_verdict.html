@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --bg: #0a0a0b;
+        --surface: #121215;
+        --line: #26262a;
+        --ink: #f5f5f7;
+        --muted: #8e8e93;
+        --font-sans: "Inter", sans-serif;
+        --font-mono: "JetBrains Mono", monospace;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--bg); font-family: var(--font-sans); color: var(--ink); }
+      #root { position: relative; width: 1920px; height: 1080px; background: var(--bg); }
+      .frame { position: absolute; inset: 96px 140px; display: flex; flex-direction: column; justify-content: space-between; }
+      .top-bar {
+        display: flex; justify-content: space-between; padding-bottom: 24px;
+        border-bottom: 1px solid var(--line); font-family: var(--font-mono);
+        font-size: 28px; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase;
+      }
+      .top-bar strong { color: var(--ink); font-weight: 600; }
+      .center { margin: auto 0; max-width: 1440px; }
+      .headline { font-size: 92px; font-weight: 700; line-height: 1.08; letter-spacing: -0.04em; color: var(--ink); }
+      .headline span { color: var(--muted); }
+      .footer-cta {
+        margin-top: 64px;
+        padding-top: 40px;
+        border-top: 1px solid var(--line);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .cta-text { font-size: 34px; color: var(--muted); }
+      .cta-text strong { color: var(--ink); font-weight: 600; }
+      .cta-pill {
+        font-family: var(--font-mono);
+        font-size: 28px;
+        font-weight: 600;
+        color: #0a0a0b;
+        background: var(--ink);
+        padding: 18px 36px;
+        border-radius: 8px;
+      }
+      .progress-line { height: 2px; background: var(--line); width: 100%; }
+      .progress-fill { height: 100%; width: 100%; background: var(--ink); transform-origin: left center; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="22" data-width="1920" data-height="1080">
+      <div id="clip-outro" class="clip" data-start="0" data-duration="22" data-track-index="0">
+        <div id="outro-inner" class="frame">
+          <div class="top-bar">
+            <span><strong>05</strong> / VERDICT</span>
+            <span>HEYGEN-COM / HYPERFRAMES</span>
+          </div>
+          <div class="center">
+            <div id="o1" class="headline">Not a Premiere killer.</div>
+            <div id="o2" class="headline"><span>A new standard for AI video.</span></div>
+            <div id="o-cta" class="footer-cta">
+              <div class="cta-text"><strong>Next episode:</strong> Comment which trending repo to test.</div>
+              <div class="cta-pill">SUBSCRIBE</div>
+            </div>
+          </div>
+          <div class="progress-line"><div id="p1" class="progress-fill"></div></div>
+        </div>
+      </div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#o1", { opacity: 0, y: 28 }, { opacity: 1, y: 0, duration: 0.75, ease: "expo.out" }, 0.3);
+      tl.fromTo("#o2", { opacity: 0, y: 28 }, { opacity: 1, y: 0, duration: 0.75, ease: "expo.out" }, 3.2);
+      tl.fromTo("#o-cta", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.7, ease: "power3.out" }, 10.5);
+      tl.fromTo("#p1", { scaleX: 0 }, { scaleX: 1, duration: 21.5, ease: "none" }, 0.0);
+      tl.to("#outro-inner", { opacity: 0, duration: 0.45, ease: "power2.in" }, 21.4);
+
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+S01|How did an iPhone fourteen save two people after their car plunged three hundred feet off a cliff?
+S02|With zero cell service at the bottom of a canyon, nobody knew they had crashed.
+S03|Here is what happened inside that phone the millisecond the car slammed into the rocks.
+S04|First, a high G accelerometer inside the iPhone fourteen felt an impact up to two hundred fifty six G.
+S05|At the exact same time, the gyroscope tracked the car spinning and flipping upside down.
+S06|Next, the barometer caught a sudden cabin pressure spike as the airbags exploded open.
+S07|And the microphone heard the deafening crunch of metal and shattering glass.
+S08|Four separate sensors voted yes, triggering a loud alarm and a twenty second countdown.
+S09|When nobody tapped cancel, the phone automatically dialed nine one one.
+S10|With no cell tower nearby, it beamed their exact G P S coordinates straight to a satellite overhead.
+S11|Thirty minutes later, a rescue helicopter hoisted them out alive.
+S12|Hit subscribe right now so you do not miss tomorrow's cutaway on how airbags inflate faster than a blink.

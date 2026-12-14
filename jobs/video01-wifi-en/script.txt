@@ -1,0 +1,15 @@
+S01|How does invisible air carry a full movie straight into your phone?
+S02|Look underneath your house.
+S03|Internet data arrives through an underground fiber cable as rapid pulses of light.
+S04|Inside your living room, the router catches those light pulses and converts them into radio waves.
+S05|Every picture, message, and video is broken down into billions of ones and zeros.
+S06|The router shapes each radio wave's height and timing to pack those bits inside.
+S07|Then the antennas blast those waves through the room at the speed of light.
+S08|Now watch what happens when the signal hits a thick concrete wall.
+S09|Your router actually broadcasts on two main bands: two point four gigahertz and five gigahertz.
+S10|Five gigahertz uses shorter waves that carry way more data, making downloads crazy fast.
+S11|But those short waves lose energy fast when they slam into concrete, metal, or water.
+S12|Two point four gigahertz uses longer waves that bend around walls and reach the back bedroom easily.
+S13|Inside your phone, a tiny antenna catches those faint waves and decodes every single bit back into video.
+S14|That is why moving your router off the floor and away from thick walls doubles your speed.
+S15|Hit subscribe right now so you do not miss tomorrow's cutaway on how undersea internet cables cross the ocean.

@@ -1,0 +1,13 @@
+.DS_Store
+out/
+assets/
+audio/
+scenes/
+scripts/
+engineering-kit/
+jobs/*/vo_*
+jobs/*/frames/
+jobs/*/previews/
+jobs/*/*.blend
+__pycache__/
+*.pyc

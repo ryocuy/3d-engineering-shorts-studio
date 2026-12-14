@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --bg: #0a0a0b;
+        --surface: #121215;
+        --line: #26262a;
+        --ink: #f5f5f7;
+        --muted: #8e8e93;
+        --subtle: #636366;
+        --font-sans: "Inter", sans-serif;
+        --font-mono: "JetBrains Mono", monospace;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--bg); font-family: var(--font-sans); color: var(--ink); }
+      #root { position: relative; width: 1920px; height: 1080px; background: var(--bg); }
+      .frame { position: absolute; inset: 96px 140px; display: flex; flex-direction: column; justify-content: space-between; }
+      .top-bar {
+        display: flex; justify-content: space-between; padding-bottom: 24px;
+        border-bottom: 1px solid var(--line); font-family: var(--font-mono);
+        font-size: 28px; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase;
+      }
+      .top-bar strong { color: var(--ink); font-weight: 600; }
+      .body-area { margin: auto 0; }
+      .heading { font-size: 76px; font-weight: 700; letter-spacing: -0.035em; margin-bottom: 52px; }
+      .spec-table { width: 100%; border-top: 1px solid var(--line); }
+      .spec-row {
+        display: grid;
+        grid-template-columns: 360px 1fr 1fr;
+        gap: 48px;
+        padding: 34px 0;
+        border-bottom: 1px solid var(--line);
+        align-items: center;
+      }
+      .spec-row.head {
+        font-family: var(--font-mono);
+        font-size: 28px;
+        color: var(--muted);
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        padding: 22px 0;
+      }
+      .c-key { font-family: var(--font-mono); font-size: 28px; color: var(--muted); }
+      .c-old { font-size: 32px; color: var(--subtle); }
+      .c-new { font-size: 34px; color: var(--ink); font-weight: 600; }
+      .flow-grid {
+        display: grid;
+        grid-template-columns: 1fr 80px 1fr 80px 1fr;
+        align-items: center;
+        margin-top: 24px;
+      }
+      .step-box {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 44px 36px;
+      }
+      .step-num { font-family: var(--font-mono); font-size: 28px; color: var(--muted); margin-bottom: 20px; }
+      .step-name { font-family: var(--font-mono); font-size: 38px; font-weight: 600; color: var(--ink); margin-bottom: 16px; }
+      .step-desc { font-size: 28px; color: var(--muted); line-height: 1.45; }
+      .sep { text-align: center; font-family: var(--font-mono); font-size: 38px; color: var(--subtle); }
+      .progress-line { height: 2px; background: var(--line); width: 100%; }
+      .progress-fill { height: 100%; width: 100%; background: var(--ink); transform-origin: left center; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="33.5" data-width="1920" data-height="1080">
+      <!-- Part 1: Minimalist Spec Comparison (0 - 16.5s) -->
+      <div id="clip-spec" class="clip" data-start="0" data-duration="16.5" data-track-index="0">
+        <div id="spec-inner" class="frame">
+          <div class="top-bar">
+            <span><strong>02</strong> / ARCHITECTURE</span>
+            <span>WHY 102K+ STARS</span>
+          </div>
+          <div class="body-area">
+            <div id="t1" class="heading">Zero React. Pure Web Primitives.</div>
+            <div class="spec-table">
+              <div class="spec-row head">
+                <div>DIMENSION</div>
+                <div>REACT-BASED (REMOTION)</div>
+                <div>HYPERFRAMES</div>
+              </div>
+              <div class="spec-row r-item">
+                <div class="c-key">Runtime</div>
+                <div class="c-old">React + Bundler Toolchain</div>
+                <div class="c-new">Plain HTML, CSS &amp; JavaScript</div>
+              </div>
+              <div class="spec-row r-item">
+                <div class="c-key">Timeline</div>
+                <div class="c-old">Frame-hook React state</div>
+                <div class="c-new">Paused GSAP seekable timeline</div>
+              </div>
+              <div class="spec-row r-item">
+                <div class="c-key">Agent Editing</div>
+                <div class="c-old">Multi-component refactor</div>
+                <div class="c-new">Single-file surgical edits</div>
+              </div>
+            </div>
+          </div>
+          <div class="progress-line"><div id="p1" class="progress-fill"></div></div>
+        </div>
+      </div>
+
+      <!-- Part 2: Deterministic Pipeline (16.5s - 33.5s) -->
+      <div id="clip-flow" class="clip" data-start="16.5" data-duration="17" data-track-index="0">
+        <div id="flow-inner" class="frame">
+          <div class="top-bar">
+            <span><strong>02</strong> / RENDER CONTRACT</span>
+            <span>DETERMINISTIC OUTPUT</span>
+          </div>
+          <div class="body-area">
+            <div id="t2" class="heading">How Every Frame Is Rendered</div>
+            <div class="flow-grid">
+              <div class="step-box s-item">
+                <div class="step-num">STEP 01</div>
+                <div class="step-name">index.html</div>
+                <div class="step-desc">Author layout, typography, and GSAP timeline in plain HTML.</div>
+              </div>
+              <div class="sep">→</div>
+              <div class="step-box s-item">
+                <div class="step-num">STEP 02</div>
+                <div class="step-name">Chromium</div>
+                <div class="step-desc">Seeks paused timeline frame by frame with zero drift.</div>
+              </div>
+              <div class="sep">→</div>
+              <div class="step-box s-item">
+                <div class="step-num">STEP 03</div>
+                <div class="step-name">FFmpeg</div>
+                <div class="step-desc">Encodes reproducible 1080p MP4 straight from frames.</div>
+              </div>
+            </div>
+          </div>
+          <div class="progress-line"><div id="p2" class="progress-fill"></div></div>
+        </div>
+      </div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#t1", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.7, ease: "expo.out" }, 0.25);
+      tl.fromTo(".r-item", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.55, stagger: 0.35, ease: "power3.out" }, 1.1);
+      tl.fromTo("#p1", { scaleX: 0 }, { scaleX: 1, duration: 16.0, ease: "none" }, 0.0);
+      tl.to("#spec-inner", { opacity: 0, duration: 0.45, ease: "power2.in" }, 15.9);
+
+      tl.fromTo("#t2", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.7, ease: "expo.out" }, 16.75);
+      tl.fromTo(".s-item", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.6, stagger: 0.45, ease: "power3.out" }, 17.6);
+      tl.fromTo("#p2", { scaleX: 0 }, { scaleX: 1, duration: 16.5, ease: "none" }, 16.5);
+      tl.to("#flow-inner", { opacity: 0, duration: 0.45, ease: "power2.in" }, 32.9);
+
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+S01|What actually happens in one second when you tap play on a YouTube video?
+S02|Your phone blasts a tiny request packet as radio waves straight to the nearest cell tower.
+S03|Inside that tower, the B T S receiver converts those radio waves into pulses of light.
+S04|Those light pulses shoot down underground fiber optic cables toward Google's servers.
+S05|Here is the secret: your request rarely travels all the way across the ocean.
+S06|Google hides local cache servers right inside your mobile carrier's own building.
+S07|Instead of sending one giant movie file, the server slices the video into tiny two to four second chunks.
+S08|Using the quick protocol, those video chunks race back through the fiber cable to the cell tower.
+S09|The tower beams them back through the air straight into your phone's antenna.
+S10|If your signal drops, your phone instantly swaps to smaller chunks so the video never freezes.
+S11|Your screen stacks those chunks seamlessly, playing crisp video in under a fraction of a second.
+S12|Hit subscribe right now so you do not miss tomorrow's cutaway on how GPS satellites find your exact location.
